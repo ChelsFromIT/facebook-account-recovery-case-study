@@ -22,7 +22,7 @@ This work represents original research into:
 
 1. Impact: The amount of people locked out of their accounts
 2. Community: Scholars/researchers studying the problem
-3. Solutions: What a better system — legacy account maintenance, true account continuity, and accountability from online platforms — could look like.
+3. Solutions: Ideas for a better system and improvements for legacy account maintenance, true account continuity, and accountability from online platforms
 
 This is an opportunity for collective healing and collaborative growth.
 
